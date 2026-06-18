@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelEase – Travel & Tour Booking System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header site-header--hero" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="TravelEase Home">
+        <span class="logo-icon">✈</span>
+        <span class="logo-text">TravelEase</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Tour Packages</a></li>
+        <li><a href="contact.html" class="nav-link nav-cta">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero-slides" id="hero-slides">
+        <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1600&q=80')">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <p class="hero-tag">Discover the World</p>
+            <h1 class="hero-title">Maldives Paradise <span>Crystal Waters Await</span></h1>
+            <p class="hero-sub">Escape to pristine beaches, turquoise lagoons, and luxury overwater bungalows.</p>
+            <div class="hero-actions">
+              <a href="services.html" class="btn btn-primary">Explore Packages</a>
+              <a href="about.html" class="btn btn-ghost">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=1600&q=80')">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <p class="hero-tag">Adventure Awaits</p>
+            <h1 class="hero-title">Swiss Alps <span>Peak Experiences</span></h1>
+            <p class="hero-sub">Conquer majestic mountain peaks and breathe in the purest alpine air.</p>
+            <div class="hero-actions">
+              <a href="services.html" class="btn btn-primary">Explore Packages</a>
+              <a href="about.html" class="btn btn-ghost">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1600&q=80')">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <p class="hero-tag">Cultural Journey</p>
+            <h1 class="hero-title">Kyoto, Japan <span>Timeless Traditions</span></h1>
+            <p class="hero-sub">Immerse yourself in ancient temples, cherry blossoms, and rich culture.</p>
+            <div class="hero-actions">
+              <a href="services.html" class="btn btn-primary">Explore Packages</a>
+              <a href="about.html" class="btn btn-ghost">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="slide-btn slide-prev" id="slide-prev" aria-label="Previous slide">&#8249;</button>
+      <button class="slide-btn slide-next" id="slide-next" aria-label="Next slide">&#8250;</button>
+      <div class="slide-dots" id="slide-dots" role="tablist"></div>
+
+
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-bar" aria-label="Statistics">
+      <div class="container stats-grid">
+        <div class="stat-item"><span class="stat-num">12K+</span><span class="stat-lbl">Happy Travelers</span></div>
+        <div class="stat-item"><span class="stat-num">80+</span><span class="stat-lbl">Destinations</span></div>
+        <div class="stat-item"><span class="stat-num">150+</span><span class="stat-lbl">Tour Packages</span></div>
+        <div class="stat-item"><span class="stat-num">15 Yrs</span><span class="stat-lbl">Of Experience</span></div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section-pad" aria-labelledby="intro-h">
+      <div class="container intro-grid">
+        <div class="intro-text">
+          <p class="section-tag">Who We Are</p>
+          <h2 id="intro-h" class="section-title">Your Journey Starts<br />with TravelEase</h2>
+          <p>We are a passionate team of travel experts dedicated to crafting unforgettable experiences. From hidden island getaways to cultural city tours, we handle every detail so you can focus on making memories.</p>
+          <ul class="check-list" role="list">
+            <li><span class="chk">✓</span> Handpicked destinations worldwide</li>
+            <li><span class="chk">✓</span> 24/7 dedicated travel support</li>
+            <li><span class="chk">✓</span> Best price guarantee</li>
+            <li><span class="chk">✓</span> Fully customizable itineraries</li>
+          </ul>
+          <a href="about.html" class="btn btn-primary">About Us</a>
+        </div>
+        <div class="intro-imgs">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80" alt="Tropical beach" class="intro-main" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400&q=80" alt="Luxury hotel pool" class="intro-small" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED DESTINATIONS -->
+    <section class="featured-dest section-pad bg-light" aria-labelledby="dest-h">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Explore the World</p>
+          <h2 id="dest-h" class="section-title">Featured Destinations</h2>
+          <p class="section-sub">Handpicked locations that will leave you breathless</p>
+        </div>
+        <div class="dest-mosaic">
+          <article class="dest-card dest-card--tall">
+            <img src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=900&q=80" alt="Santorini, Greece" loading="lazy" />
+            <div class="dest-info"><h3>Santorini, Greece</h3><p>Island</p></div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80" alt="Rome, Italy" loading="lazy" />
+            <div class="dest-info"><h3>Rome, Italy</h3><p>Historical</p></div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80" alt="Banff, Canada" loading="lazy" />
+            <div class="dest-info"><h3>Banff, Canada</h3><p>Mountain</p></div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80" alt="Bali, Indonesia" loading="lazy" />
+            <div class="dest-info"><h3>Bali, Indonesia</h3><p>Beach</p></div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80" alt="Patagonia" loading="lazy" />
+            <div class="dest-info"><h3>Patagonia, Argentina</h3><p>Adventure</p></div>
+          </article>
+        </div>
+        <div class="section-cta">
+          <a href="services.html" class="btn btn-outline">View All Destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PACKAGES -->
+    <section class="featured-pkgs section-pad" aria-labelledby="pkg-h">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Top Picks</p>
+          <h2 id="pkg-h" class="section-title">Featured Tour Packages</h2>
+          <p class="section-sub">Curated experiences at unbeatable value</p>
+        </div>
+        <div class="pkg-grid">
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&q=80" alt="Maldives Beach Escape" loading="lazy" />
+              <span class="pkg-badge">Best Seller</span>
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Beach</span>
+              <h3 class="pkg-title">Maldives Beach Escape</h3>
+              <p class="pkg-desc">7 nights in an overwater villa with breakfast, snorkeling &amp; sunset cruise included.</p>
+              <div class="pkg-meta">
+                <span>⏱ 7 Days / 6 Nights</span>
+                <span>★ 4.9 (312)</span>
+              </div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $2,499</div>
+                <a href="contact.html?package=Maldives+Beach+Escape" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=600&q=80" alt="Swiss Alps Adventure" loading="lazy" />
+              <span class="pkg-badge pkg-badge--new">New</span>
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Mountain</span>
+              <h3 class="pkg-title">Swiss Alps Adventure</h3>
+              <p class="pkg-desc">5 days of skiing, hiking, and cable car rides through the iconic Swiss Alps.</p>
+              <div class="pkg-meta">
+                <span>⏱ 5 Days / 4 Nights</span>
+                <span>★ 4.8 (198)</span>
+              </div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $1,899</div>
+                <a href="contact.html?package=Swiss+Alps+Adventure" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80" alt="Kyoto Cultural Tour" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Historical</span>
+              <h3 class="pkg-title">Kyoto Cultural Tour</h3>
+              <p class="pkg-desc">Explore ancient temples, traditional tea ceremonies, and vibrant street markets.</p>
+              <div class="pkg-meta">
+                <span>⏱ 6 Days / 5 Nights</span>
+                <span>★ 4.9 (421)</span>
+              </div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $1,650</div>
+                <a href="contact.html?package=Kyoto+Cultural+Tour" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="section-cta">
+          <a href="services.html" class="btn btn-outline">See All Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-us section-pad bg-navy" aria-labelledby="why-h">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag section-tag--light">Why TravelEase</p>
+          <h2 id="why-h" class="section-title section-title--light">Travel Better With Us</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card"><div class="why-ico">🏆</div><h3>Award-Winning Service</h3><p>Recognized by Travel Weekly as Best Boutique Agency for 3 consecutive years.</p></div>
+          <div class="why-card"><div class="why-ico">💰</div><h3>Best Price Guarantee</h3><p>Find a lower price and we'll match it — no questions asked.</p></div>
+          <div class="why-card"><div class="why-ico">🛡️</div><h3>Safe &amp; Secure Travel</h3><p>Fully insured packages with 24/7 emergency assistance wherever you are.</p></div>
+          <div class="why-card"><div class="why-ico">🌍</div><h3>80+ Destinations</h3><p>From tropical islands to mountain retreats — we have your dream trip covered.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section-pad" aria-labelledby="test-h">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">What Travelers Say</p>
+          <h2 id="test-h" class="section-title">Real Stories, Real Smiles</h2>
+        </div>
+        <div class="testi-grid">
+          <article class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"TravelEase made our honeymoon in Maldives absolutely magical. Every detail was perfectly arranged. We'll definitely book again!"</p>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt="Sarah M." loading="lazy" />
+              <div><strong>Sarah M.</strong><span>Maldives Beach Escape</span></div>
+            </div>
+          </article>
+          <article class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"The Swiss Alps package was beyond our expectations. The guides were knowledgeable and accommodations were top-notch!"</p>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80" alt="James R." loading="lazy" />
+              <div><strong>James R.</strong><span>Swiss Alps Adventure</span></div>
+            </div>
+          </article>
+          <article class="testi-card">
+            <div class="testi-stars">★★★★☆</div>
+            <p>"Kyoto was a dream! The cultural tour opened my eyes to a different world. TravelEase's attention to detail is second to none."</p>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Emily K." loading="lazy" />
+              <div><strong>Emily K.</strong><span>Kyoto Cultural Tour</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner" aria-label="Call to action">
+      <div class="cta-bg" style="background-image:url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80')"></div>
+      <div class="cta-overlay"></div>
+      <div class="container cta-content">
+        <h2>Ready for Your Next Adventure?</h2>
+        <p>Book your dream trip today and get 10% off your first package.</p>
+        <a href="contact.html" class="btn btn-white btn-lg">Book Your Trip Now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo--light"><span class="logo-icon">✈</span><span class="logo-text">TravelEase</span></a>
+        <p>Your trusted partner for extraordinary travel experiences around the globe.</p>
+        <div class="social-links" aria-label="Social media">
+          <a href="#" aria-label="Facebook" class="social-link">f</a>
+          <a href="#" aria-label="Instagram" class="social-link">ig</a>
+          <a href="#" aria-label="Twitter" class="social-link">tw</a>
+          <a href="#" aria-label="YouTube" class="social-link">yt</a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer links">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Tour Packages</a></li>
+          <li><a href="contact.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <address>
+          <p>📍 123 Travel Lane, Manila, Philippines</p>
+          <p>📞 <a href="tel:+639001234567">+63 900 123 4567</a></p>
+          <p>✉ <a href="mailto:hello@travelease.ph">hello@travelease.ph</a></p>
+          <p>🕐 Mon–Fri: 8AM – 7PM</p>
+        </address>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get exclusive deals and travel tips in your inbox.</p>
+        <form class="nl-form" id="nl-form" aria-label="Newsletter signup">
+          <label for="nl-email" class="sr-only">Email address</label>
+          <input type="email" id="nl-email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 TravelEase Travel &amp; Tour Booking System. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+      <div class="modal-check">✓</div>
+      <h2 id="modal-title">Booking Confirmed!</h2>
+      <p id="modal-msg">Your booking has been received. We'll contact you within 24 hours.</p>
+      <button class="btn btn-primary" id="modal-ok">Great, Thanks!</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

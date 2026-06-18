@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Now – TravelEase</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header site-header--solid" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="logo"><span class="logo-icon">✈</span><span class="logo-text">TravelEase</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Tour Packages</a></li>
+        <li><a href="contact.html" class="nav-link nav-cta active">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1488085061387-422e29b40080?w=1600&q=80')" aria-label="Contact page hero">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <p class="hero-tag">Start Your Journey</p>
+        <h1>Book Your Trip</h1>
+        <p>Fill in the form below and our team will get back to you within 24 hours</p>
+      </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section class="booking-section section-pad" aria-labelledby="book-h">
+      <div class="container booking-layout">
+
+        <!-- FORM -->
+        <div class="booking-form-wrap">
+          <div class="form-card">
+            <h2 id="book-h">Booking Form</h2>
+            <p class="form-sub">All fields marked with <span class="req-mark">*</span> are required.</p>
+
+            <form id="booking-form" novalidate aria-label="Booking form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">Full Name <span class="req-mark">*</span></label>
+                  <input type="text" id="full-name" name="fullName" placeholder="e.g. Juan dela Cruz" autocomplete="name" />
+                  <span class="field-error" id="full-name-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address <span class="req-mark">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="e.g. juan@email.com" autocomplete="email" />
+                  <span class="field-error" id="email-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Contact Number <span class="req-mark">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="e.g. +63 900 123 4567" autocomplete="tel" />
+                  <span class="field-error" id="phone-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="package">Selected Package <span class="req-mark">*</span></label>
+                  <select id="package" name="package">
+                    <option value="">— Choose a package —</option>
+                    <optgroup label="🏖 Beach">
+                      <option value="Maldives Beach Escape">Maldives Beach Escape – $2,499</option>
+                      <option value="Boracay Island Bliss">Boracay Island Bliss – $699</option>
+                      <option value="Bali Beach Retreat">Bali Beach Retreat – $1,199</option>
+                    </optgroup>
+                    <optgroup label="⛰ Mountain">
+                      <option value="Swiss Alps Adventure">Swiss Alps Adventure – $1,899</option>
+                      <option value="Banff National Park Trek">Banff National Park Trek – $2,199</option>
+                      <option value="Nepal Himalaya Base Camp">Nepal Himalaya Base Camp – $3,499</option>
+                    </optgroup>
+                    <optgroup label="🏛 Historical">
+                      <option value="Kyoto Cultural Tour">Kyoto Cultural Tour – $1,650</option>
+                      <option value="Rome and Ancient Italy">Rome &amp; Ancient Italy – $2,099</option>
+                      <option value="Egypt Pyramids Expedition">Egypt Pyramids Expedition – $2,299</option>
+                    </optgroup>
+                    <optgroup label="🧗 Adventure">
+                      <option value="Patagonia Wilderness Trek">Patagonia Wilderness Trek – $3,299</option>
+                      <option value="Costa Rica Jungle Safari">Costa Rica Jungle Safari – $1,999</option>
+                    </optgroup>
+                    <optgroup label="🏝 Island">
+                      <option value="Santorini Sunset Escape">Santorini Sunset Escape – $2,399</option>
+                      <option value="Palawan Island Hopping">Palawan Island Hopping – $849</option>
+                    </optgroup>
+                  </select>
+                  <span class="field-error" id="package-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="travel-date">Preferred Travel Date <span class="req-mark">*</span></label>
+                  <input type="date" id="travel-date" name="travelDate" />
+                  <span class="field-error" id="date-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="travelers">Number of Travelers <span class="req-mark">*</span></label>
+                  <input type="number" id="travelers" name="travelers" placeholder="e.g. 2" min="1" max="50" />
+                  <span class="field-error" id="travelers-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message / Special Requests</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about special requests, dietary needs, accessibility requirements, etc."></textarea>
+              </div>
+
+              <div class="form-group form-check">
+                <input type="checkbox" id="agree-terms" name="agreeTerms" />
+                <label for="agree-terms">I agree to the <a href="#">Terms &amp; Conditions</a> and <a href="#">Privacy Policy</a> <span class="req-mark">*</span></label>
+                <span class="field-error" id="terms-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                <span>Submit Booking Request</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- BOOKING SUMMARY -->
+          <div class="booking-summary" id="booking-summary" hidden aria-live="polite">
+            <h3>📋 Booking Summary</h3>
+            <div class="summary-grid" id="summary-grid"></div>
+            <p class="summary-note">Our team will confirm your booking and send a full itinerary within 24 hours.</p>
+          </div>
+        </div>
+
+        <!-- SIDEBAR INFO -->
+        <aside class="booking-sidebar" aria-label="Contact information">
+          <div class="sidebar-card">
+            <h3>📞 Need Help?</h3>
+            <p>Our travel consultants are available to assist you.</p>
+            <address>
+              <p><strong>Phone:</strong> <a href="tel:+639001234567">+63 900 123 4567</a></p>
+              <p><strong>Email:</strong> <a href="mailto:hello@travelease.ph">hello@travelease.ph</a></p>
+              <p><strong>Hours:</strong> Mon–Fri, 8AM–7PM</p>
+            </address>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>✅ Why Book With Us</h3>
+            <ul class="check-list" role="list">
+              <li><span class="chk">✓</span> Free cancellation within 48 hours</li>
+              <li><span class="chk">✓</span> Best price guarantee</li>
+              <li><span class="chk">✓</span> 24/7 emergency support</li>
+              <li><span class="chk">✓</span> Fully insured packages</li>
+              <li><span class="chk">✓</span> Expert local guides</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card sidebar-img-card">
+            <img src="https://images.unsplash.com/photo-1501554728187-ce583db33af7?w=400&q=80" alt="Happy traveler on vacation" loading="lazy" />
+            <div class="sidebar-img-text">
+              <p>Join <strong>12,000+</strong> happy travelers who have trusted TravelEase for their dream vacations.</p>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- MAP / LOCATION -->
+    <section class="location-section section-pad bg-light" aria-labelledby="loc-h">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Find Us</p>
+          <h2 id="loc-h" class="section-title">Visit Our Office</h2>
+        </div>
+        <div class="location-grid">
+          <div class="location-info">
+            <div class="loc-item">
+              <span class="loc-ico">📍</span>
+              <div>
+                <h4>Address</h4>
+                <p>123 Travel Lane, Makati City,<br />Metro Manila, Philippines 1200</p>
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-ico">📞</span>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+639001234567">+63 900 123 4567</a></p>
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-ico">✉</span>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:hello@travelease.ph">hello@travelease.ph</a></p>
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-ico">🕐</span>
+              <div>
+                <h4>Office Hours</h4>
+                <p>Monday – Friday: 8:00 AM – 7:00 PM<br />Saturday: 9:00 AM – 4:00 PM</p>
+              </div>
+            </div>
+          </div>
+          <div class="map-placeholder" role="img" aria-label="Map placeholder showing Manila office location">
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" alt="Aerial view of Manila city" loading="lazy" />
+            <div class="map-pin" aria-hidden="true">📍 TravelEase Office</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo--light"><span class="logo-icon">✈</span><span class="logo-text">TravelEase</span></a>
+        <p>Your trusted partner for extraordinary travel experiences around the globe.</p>
+        <div class="social-links" aria-label="Social media">
+          <a href="#" aria-label="Facebook" class="social-link">f</a>
+          <a href="#" aria-label="Instagram" class="social-link">ig</a>
+          <a href="#" aria-label="Twitter" class="social-link">tw</a>
+          <a href="#" aria-label="YouTube" class="social-link">yt</a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer links">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Tour Packages</a></li>
+          <li><a href="contact.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <address>
+          <p>📍 123 Travel Lane, Manila, Philippines</p>
+          <p>📞 <a href="tel:+639001234567">+63 900 123 4567</a></p>
+          <p>✉ <a href="mailto:hello@travelease.ph">hello@travelease.ph</a></p>
+          <p>🕐 Mon–Fri: 8AM – 7PM</p>
+        </address>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get exclusive deals and travel tips in your inbox.</p>
+        <form class="nl-form" id="nl-form" aria-label="Newsletter signup">
+          <label for="nl-email4" class="sr-only">Email address</label>
+          <input type="email" id="nl-email4" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 TravelEase Travel &amp; Tour Booking System. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+      <div class="modal-check">✓</div>
+      <h2 id="modal-title">Booking Confirmed!</h2>
+      <p id="modal-msg">Thank you! Your booking request has been received. Our team will contact you within 24 hours with your itinerary details.</p>
+      <button class="btn btn-primary" id="modal-ok">Great, Thanks!</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

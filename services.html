@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tour Packages – TravelEase</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header site-header--solid" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="logo"><span class="logo-icon">✈</span><span class="logo-text">TravelEase</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link active">Tour Packages</a></li>
+        <li><a href="contact.html" class="nav-link nav-cta">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=1600&q=80')" aria-label="Tour packages hero">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <p class="hero-tag">Explore &amp; Discover</p>
+        <h1>Tour Packages</h1>
+        <p>Find your perfect getaway from our 150+ handpicked packages</p>
+      </div>
+    </section>
+
+    <!-- SEARCH & FILTER -->
+    <section class="filter-bar" aria-label="Search and filter packages">
+      <div class="container filter-inner">
+        <form class="pkg-search-form" id="pkg-search-form" role="search" aria-label="Search packages">
+          <label for="pkg-search" class="sr-only">Search destinations</label>
+          <span class="search-ico">🔍</span>
+          <input type="text" id="pkg-search" placeholder="Search destinations or packages…" autocomplete="off" />
+        </form>
+        <div class="filter-cats" role="group" aria-label="Filter by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="beach">🏖 Beach</button>
+          <button class="filter-btn" data-filter="mountain">⛰ Mountain</button>
+          <button class="filter-btn" data-filter="historical">🏛 Historical</button>
+          <button class="filter-btn" data-filter="adventure">🧗 Adventure</button>
+          <button class="filter-btn" data-filter="island">🏝 Island</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES GRID -->
+    <section class="packages-page section-pad" aria-labelledby="pkgs-h">
+      <div class="container">
+        <div class="results-meta">
+          <h2 id="pkgs-h" class="results-title">All Packages</h2>
+          <span class="results-count" id="results-count"></span>
+        </div>
+        <div class="pkg-grid" id="pkg-grid">
+
+          <!-- Beach -->
+          <article class="pkg-card" data-category="beach" data-name="Maldives Beach Escape">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&q=80" alt="Maldives Beach Escape" loading="lazy" />
+              <span class="pkg-badge">Best Seller</span>
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Beach</span>
+              <h3 class="pkg-title">Maldives Beach Escape</h3>
+              <p class="pkg-desc">7 nights in an overwater villa with breakfast, snorkeling &amp; sunset cruise included.</p>
+              <div class="pkg-meta"><span>⏱ 7 Days / 6 Nights</span><span>★ 4.9 (312)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $2,499</div>
+                <a href="contact.html?package=Maldives+Beach+Escape" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="beach" data-name="Boracay Island Bliss">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80" alt="Boracay Island Bliss" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Beach</span>
+              <h3 class="pkg-title">Boracay Island Bliss</h3>
+              <p class="pkg-desc">White sand beaches, crystal clear waters, and vibrant nightlife on this world-famous island.</p>
+              <div class="pkg-meta"><span>⏱ 4 Days / 3 Nights</span><span>★ 4.7 (589)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $699</div>
+                <a href="contact.html?package=Boracay+Island+Bliss" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="beach" data-name="Bali Beach Retreat">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali Beach Retreat" loading="lazy" />
+              <span class="pkg-badge pkg-badge--sale">Sale</span>
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Beach</span>
+              <h3 class="pkg-title">Bali Beach Retreat</h3>
+              <p class="pkg-desc">A blend of surf, spa, and spiritual experiences on the Island of the Gods.</p>
+              <div class="pkg-meta"><span>⏱ 6 Days / 5 Nights</span><span>★ 4.8 (445)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $1,199</div>
+                <a href="contact.html?package=Bali+Beach+Retreat" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mountain -->
+          <article class="pkg-card" data-category="mountain" data-name="Swiss Alps Adventure">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=600&q=80" alt="Swiss Alps Adventure" loading="lazy" />
+              <span class="pkg-badge pkg-badge--new">New</span>
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Mountain</span>
+              <h3 class="pkg-title">Swiss Alps Adventure</h3>
+              <p class="pkg-desc">5 days of skiing, hiking, and cable car rides through the iconic Swiss Alps.</p>
+              <div class="pkg-meta"><span>⏱ 5 Days / 4 Nights</span><span>★ 4.8 (198)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $1,899</div>
+                <a href="contact.html?package=Swiss+Alps+Adventure" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="mountain" data-name="Banff National Park Trek">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80" alt="Banff National Park Trek" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Mountain</span>
+              <h3 class="pkg-title">Banff National Park Trek</h3>
+              <p class="pkg-desc">Explore turquoise glacial lakes, rugged mountain peaks, and abundant wildlife in Canada.</p>
+              <div class="pkg-meta"><span>⏱ 8 Days / 7 Nights</span><span>★ 4.9 (267)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $2,199</div>
+                <a href="contact.html?package=Banff+National+Park+Trek" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="mountain" data-name="Nepal Himalaya Base Camp">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80" alt="Nepal Himalaya Base Camp" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Mountain</span>
+              <h3 class="pkg-title">Nepal Himalaya Base Camp</h3>
+              <p class="pkg-desc">Trek to Everest Base Camp with expert Sherpa guides through breathtaking Himalayan scenery.</p>
+              <div class="pkg-meta"><span>⏱ 14 Days / 13 Nights</span><span>★ 5.0 (89)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $3,499</div>
+                <a href="contact.html?package=Nepal+Himalaya+Base+Camp" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Historical -->
+          <article class="pkg-card" data-category="historical" data-name="Kyoto Cultural Tour">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80" alt="Kyoto Cultural Tour" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Historical</span>
+              <h3 class="pkg-title">Kyoto Cultural Tour</h3>
+              <p class="pkg-desc">Explore ancient temples, traditional tea ceremonies, and vibrant street markets.</p>
+              <div class="pkg-meta"><span>⏱ 6 Days / 5 Nights</span><span>★ 4.9 (421)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $1,650</div>
+                <a href="contact.html?package=Kyoto+Cultural+Tour" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="historical" data-name="Rome & Ancient Italy">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80" alt="Rome & Ancient Italy" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Historical</span>
+              <h3 class="pkg-title">Rome &amp; Ancient Italy</h3>
+              <p class="pkg-desc">Walk through the Colosseum, Vatican City, and the timeless streets of Rome.</p>
+              <div class="pkg-meta"><span>⏱ 7 Days / 6 Nights</span><span>★ 4.8 (356)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $2,099</div>
+                <a href="contact.html?package=Rome+and+Ancient+Italy" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="historical" data-name="Egypt Pyramids Expedition">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?w=600&q=80" alt="Egypt Pyramids Expedition" loading="lazy" />
+              <span class="pkg-badge pkg-badge--new">New</span>
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Historical</span>
+              <h3 class="pkg-title">Egypt Pyramids Expedition</h3>
+              <p class="pkg-desc">Uncover the mysteries of the ancient world — pyramids, sphinx, and the Nile River.</p>
+              <div class="pkg-meta"><span>⏱ 9 Days / 8 Nights</span><span>★ 4.7 (143)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $2,299</div>
+                <a href="contact.html?package=Egypt+Pyramids+Expedition" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Adventure -->
+          <article class="pkg-card" data-category="adventure" data-name="Patagonia Wilderness Trek">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80" alt="Patagonia Wilderness Trek" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Adventure</span>
+              <h3 class="pkg-title">Patagonia Wilderness Trek</h3>
+              <p class="pkg-desc">Explore the remote glaciers, fjords, and dramatic landscapes of southern Argentina.</p>
+              <div class="pkg-meta"><span>⏱ 10 Days / 9 Nights</span><span>★ 4.9 (112)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $3,299</div>
+                <a href="contact.html?package=Patagonia+Wilderness+Trek" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="adventure" data-name="Costa Rica Jungle Safari">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?w=600&q=80" alt="Costa Rica Jungle Safari" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Adventure</span>
+              <h3 class="pkg-title">Costa Rica Jungle Safari</h3>
+              <p class="pkg-desc">Zip-line through rainforests, spot exotic wildlife, and surf on Pacific beaches.</p>
+              <div class="pkg-meta"><span>⏱ 7 Days / 6 Nights</span><span>★ 4.8 (224)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $1,999</div>
+                <a href="contact.html?package=Costa+Rica+Jungle+Safari" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Island -->
+          <article class="pkg-card" data-category="island" data-name="Santorini Sunset Escape">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=600&q=80" alt="Santorini Sunset Escape" loading="lazy" />
+              <span class="pkg-badge">Best Seller</span>
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Island</span>
+              <h3 class="pkg-title">Santorini Sunset Escape</h3>
+              <p class="pkg-desc">Blue-domed churches, volcanic beaches, and iconic Mediterranean sunsets in Greece.</p>
+              <div class="pkg-meta"><span>⏱ 6 Days / 5 Nights</span><span>★ 4.9 (502)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $2,399</div>
+                <a href="contact.html?package=Santorini+Sunset+Escape" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-category="island" data-name="Palawan Island Hopping">
+            <div class="pkg-img-wrap">
+              <img src="https://images.unsplash.com/photo-1559494007-9f5847c49d94?w=600&q=80" alt="Palawan Island Hopping" loading="lazy" />
+            </div>
+            <div class="pkg-body">
+              <span class="pkg-cat">Island</span>
+              <h3 class="pkg-title">Palawan Island Hopping</h3>
+              <p class="pkg-desc">Explore the world's best island — stunning lagoons, pristine coral reefs &amp; limestone cliffs.</p>
+              <div class="pkg-meta"><span>⏱ 5 Days / 4 Nights</span><span>★ 5.0 (678)</span></div>
+              <div class="pkg-footer">
+                <div class="pkg-price"><small>From</small> $849</div>
+                <a href="contact.html?package=Palawan+Island+Hopping" class="btn btn-primary btn-sm">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- No results -->
+        <div class="no-results" id="no-results" hidden>
+          <div class="no-results-icon">🔍</div>
+          <h3>No packages found</h3>
+          <p>Try a different search term or category filter.</p>
+          <button class="btn btn-outline" id="clear-search">Clear Search</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner" aria-label="Call to action">
+      <div class="cta-bg" style="background-image:url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80')"></div>
+      <div class="cta-overlay"></div>
+      <div class="container cta-content">
+        <h2>Can't Find What You're Looking For?</h2>
+        <p>Contact us and we'll build a custom itinerary just for you.</p>
+        <a href="contact.html" class="btn btn-white btn-lg">Contact Us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo--light"><span class="logo-icon">✈</span><span class="logo-text">TravelEase</span></a>
+        <p>Your trusted partner for extraordinary travel experiences around the globe.</p>
+        <div class="social-links" aria-label="Social media">
+          <a href="#" aria-label="Facebook" class="social-link">f</a>
+          <a href="#" aria-label="Instagram" class="social-link">ig</a>
+          <a href="#" aria-label="Twitter" class="social-link">tw</a>
+          <a href="#" aria-label="YouTube" class="social-link">yt</a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer links">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Tour Packages</a></li>
+          <li><a href="contact.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <address>
+          <p>📍 123 Travel Lane, Manila, Philippines</p>
+          <p>📞 <a href="tel:+639001234567">+63 900 123 4567</a></p>
+          <p>✉ <a href="mailto:hello@travelease.ph">hello@travelease.ph</a></p>
+          <p>🕐 Mon–Fri: 8AM – 7PM</p>
+        </address>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get exclusive deals and travel tips in your inbox.</p>
+        <form class="nl-form" id="nl-form" aria-label="Newsletter signup">
+          <label for="nl-email3" class="sr-only">Email address</label>
+          <input type="email" id="nl-email3" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 TravelEase Travel &amp; Tour Booking System. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+      <div class="modal-check">✓</div>
+      <h2 id="modal-title">Booking Confirmed!</h2>
+      <p id="modal-msg">Your booking has been received. We'll contact you within 24 hours.</p>
+      <button class="btn btn-primary" id="modal-ok">Great, Thanks!</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
